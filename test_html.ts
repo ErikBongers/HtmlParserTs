@@ -16,8 +16,8 @@ function main() {
     // text = "<div id='test' class='test2'>Hello {name} and <span>World</span></div>";
     // text = "<div id='DaAjdee' class='{DaClaz}'>Hello {DaNaym} and <span>World</span></div>";
     let zever="zever";
-    text = "<div>Hello <img id='daImazz' src='{daSrc}'/></div>";
-    text = `"<div>Hello <img id='daImazz' src='{daSrc} ' toggle brol='${zever}'></div>"`;
+    // text = "<div>Hello <img id='daImazz' src='{daSrc}'/></div>";
+    text = `"<div>Hello <img id='daImazz' src='prefix: {daSrc} suffix' toggle brol='${zever}'></div>"`;
     console.log(text);
     // printTokens(text);
     // return;

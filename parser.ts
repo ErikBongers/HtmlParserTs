@@ -3,7 +3,7 @@ import {Token, TokenType} from "./HtmlTokenizer";
 
 export type Nodes = (ElementDef | Token)[];
 
-export interface AttrubuteDef {
+export interface AttributeDef {
     name: Token;
     value: Token | null; //includes quotes!
 }
@@ -11,7 +11,7 @@ export interface AttrubuteDef {
 export interface ElementDef {
     tag: string;
     nodes: Nodes;
-    attributes: Map<string, AttrubuteDef>;
+    attributes: Map<string, AttributeDef>;
 }
 
 export class Parser {
@@ -115,8 +115,8 @@ export class Parser {
         return content;
     }
 
-    parseAttributes(): Map<string, AttrubuteDef> {
-        let attrs: Map<string, AttrubuteDef> = new Map();
+    parseAttributes(): Map<string, AttributeDef> {
+        let attrs: Map<string, AttributeDef> = new Map();
         while(true) {
             let t = this.tok.peek();
             if (t == null)
